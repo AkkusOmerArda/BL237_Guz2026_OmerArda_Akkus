@@ -24,5 +24,5 @@ Bu proje, **TÜBİTAK BİLGEM** tarafından geliştirilen açık kaynaklı Türk
 ---
 **Hazırlayan:** Ömer Arda Akkuş  
 **Okul No:** 2025688002  
-**Bölüm:** Çukurova Üniversitesi - Kozan Meslek Yüksekokulu / Bilgisayar Programcılığı
+**Bölüm:** Çukurova Üniversitesi - Kozan Meslek Yüksekokulu / Bilgisayar Programcılığı  
 **Ders:** BL237 - Yapay Zeka Uygulamaları
