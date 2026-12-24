@@ -15,7 +15,7 @@ Bu proje, **TÜBİTAK BİLGEM** tarafından geliştirilen açık kaynaklı Türk
 * **Few-Shot Prompting:** Temel (`base`) modelin doğrudan hikaye ve diyalog üretebilmesi için Karagöz-Hacivat ve Nasreddin Hoca örnekleriyle bağlamsal yönlendirme (In-Context Learning) uygulanmıştır.
 * **İnteraktif Web Arayüzü:** Gradio kütüphanesi ile kültürel tema seçimi, hikaye başlangıcı, üretim kapasitesi (`max_new_tokens`) ve yaratıcılık (`temperature`) ayarları dinamik hale getirilmiştir.
 
-## 📦 Kullanılan Kütüphaneler
+## Kullanılan Kütüphaneler
 * `torch` — GPU hızlandırma ve tensör işlemleri
 * `transformers` — Model ve tokenizer yükleme
 * `bitsandbytes` — 4-bit (NF4) kuantizasyon
