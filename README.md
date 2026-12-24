@@ -15,6 +15,16 @@ Bu proje, **TÜBİTAK BİLGEM** tarafından geliştirilen açık kaynaklı Türk
 * **Few-Shot Prompting:** Temel (`base`) modelin doğrudan hikaye ve diyalog üretebilmesi için Karagöz-Hacivat ve Nasreddin Hoca örnekleriyle bağlamsal yönlendirme (In-Context Learning) uygulanmıştır.
 * **İnteraktif Web Arayüzü:** Gradio kütüphanesi ile kültürel tema seçimi, hikaye başlangıcı, üretim kapasitesi (`max_new_tokens`) ve yaratıcılık (`temperature`) ayarları dinamik hale getirilmiştir.
 
+## 📦 Kullanılan Kütüphaneler
+* `torch` — GPU hızlandırma ve tensör işlemleri
+* `transformers` — Model ve tokenizer yükleme
+* `bitsandbytes` — 4-bit (NF4) kuantizasyon
+* `accelerate` — Otomatik cihaz/bellek yönetimi
+* `huggingface_hub` — Model erişimi ve kimlik doğrulama
+* `gradio` — İnteraktif web arayüzü
+
+Tüm kütüphaneler tek komutla `pip install -r requirements.txt` şeklinde kurulabilir (Colab notebook ilk hücresinde otomatik kurulmaktadır).
+
 ## Kurulum ve Çalıştırma
 1. Hugging Face üzerinden `BILGEM-AI/Bilge-9B-base` modelinin lisans sözleşmesini onaylayın ve bir **Read** token oluşturun.
 2. Repodaki `.ipynb` dosyasını **Google Colab** üzerinde açın.
