@@ -26,6 +26,8 @@ Bu proje, **TÜBİTAK BİLGEM** tarafından geliştirilen açık kaynaklı Türk
 Tüm kütüphaneler tek komutla `pip install -r requirements.txt` şeklinde kurulabilir (Colab notebook ilk hücresinde otomatik kurulmaktadır).
 
 ## Kurulum ve Çalıştırma
+![İndirme Arayüzü](İndirme.png)
+
 1. Hugging Face üzerinden `BILGEM-AI/Bilge-9B-base` modelinin lisans sözleşmesini onaylayın ve bir **Read** token oluşturun.
 2. Repodaki `.ipynb` dosyasını **Google Colab** üzerinde açın.
 3. Üst menüden **Çalışma Zamanı > Çalışma zamanı türünü değiştir > T4 GPU** seçeneğini aktif edin.
