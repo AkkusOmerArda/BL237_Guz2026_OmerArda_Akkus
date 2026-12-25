@@ -23,8 +23,6 @@ Bu proje, **TÜBİTAK BİLGEM** tarafından geliştirilen açık kaynaklı Türk
 * `huggingface_hub` — Model erişimi ve kimlik doğrulama
 * `gradio` — İnteraktif web arayüzü
 
-Tüm kütüphaneler tek komutla `pip install -r requirements.txt` şeklinde kurulabilir (Colab notebook ilk hücresinde otomatik kurulmaktadır).
-
 ## Kurulum ve Çalıştırma
 ![İndirme Arayüzü](İndirme.png)
 
